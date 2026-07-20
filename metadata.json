@@ -1,0 +1,6 @@
+{
+  "name": "Logo Designer & Animator",
+  "description": "Design high-quality custom company logos and generate amazing animated videos of them using Gemini and Veo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
