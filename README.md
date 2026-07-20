@@ -1,20 +1,79 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎨 Logo Designer & Animator
 
-# Run and deploy your AI Studio app
+An AI-powered web application that allows users to generate professional company logos and create animated logo videos using Google's Gemini AI and Veo models.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/ada77cbc-fb7e-400c-87ff-a5f863d19d0b
+- 🎨 AI Logo Generation
+- 🎥 AI Logo Animation
+- 📤 Upload Existing Logo
+- 🖼️ Multiple Logo Styles
+- 🎬 Multiple Animation Presets
+- ⚡ Fast and Responsive Interface
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- TypeScript
+- Vite
+- Express.js
+- Tailwind CSS
+- Google Gemini API
+- Google Veo API
 
+## 🚀 Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Clone the repository:
+
+```bash
+git clone https://github.com/AAliAsif/logo-designer-animator.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## 🔑 Environment Variables
+
+Create a `.env` file and add:
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+> Never upload your real API key to GitHub.
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ ├── App.tsx
+ ├── main.tsx
+ └── index.css
+
+server.ts
+package.json
+README.md
+```
+
+## 👨‍💻 Author
+
+**Asif Ali**
+
+BS Computer Science Student  
+COMSATS University Islamabad, Wah Campus
+
+GitHub: https://github.com/AAliAsif
+
+---
+
+⭐ If you like this project, don't forget to star this repository.
